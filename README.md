@@ -3,6 +3,9 @@
 This tool slows map edge scrolling in Close Combat 3 by patching `CC3.exe`.
 Scrolling is otherwise too fast on modern machines.
 
+Download latest release .exe here:
+[View Releases](../../releases)
+
 ## What It Does
 
 The patch changes two hardcoded values inside `CC3.exe`:
